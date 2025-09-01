@@ -1,0 +1,88 @@
+[
+    {
+        "activity_name": "The Crocodile",
+        "description": "The Crocodile has hosted iconic bands and continues to showcase both local and national talent in an intimate setting.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Live Music Venues"],
+        "img": "img/crocodile.jpeg"
+    },
+    {
+        "activity_name": "Neumos",
+        "description": "Neumos offers a vibrant atmosphere and excellent sound quality, making it a favorite among music lovers.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Live Music Venues"],
+        "img": "img/Neumos.jpeg"
+    },
+    {
+        "activity_name": "The Sunset",
+        "description": "A cozy venue in the Ballard neighborhood, The Sunset features an intimate stage and a diverse lineup of local and touring artists..",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Live Music Venues"],
+        "img": "img/sunset.jpeg"
+    },
+    {
+        "activity_name": "The Triple Door",
+        "description": "Offering a unique experience that combines live music with gourmet dining, The Triple Door is a classy venue known for its acoustics and elegant ambiance.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Live Music Venues"],
+        "img": "img/triple.jpeg"
+    },
+    {
+        "activity_name": "GameWorks",
+        "description": "GameWorks offers a diverse range of arcade games, virtual reality experiences, and classic favorites in a vibrant entertainment setting.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Gaming and Arcades"],
+        "img": "img/GameWorks.jpeg"
+    },
+    {
+        "activity_name": "Seattle Pinball Museum",
+        "description": "This museum features a collection of playable pinball machines from different eras, offering a nostalgic gaming experience.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Gaming and Arcades"],
+        "img": "img/pinball.jpeg"
+    },
+    {
+        "activity_name": "Add-a-Ball Arcade",
+        "description": "Add-a-Ball Arcade features a retro vibe with a variety of classic arcade games and pinball machines.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Gaming and Arcades"],
+        "img": "img/addball.jpeg"
+    },
+    {
+        "activity_name": "Round1",
+        "description": "Round1 in Southcenter Mall offers a wide range of arcade games, bowling, karaoke, and other entertainment options for all ages.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Gaming and Arcades"],
+        "img": "img/round.jpeg"
+    },
+    {
+        "activity_name": "Seattle Repertory Theatre",
+        "description": "A leading regional theater known for its diverse productions and commitment to artistic excellence.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Theaters and Performing Arts"],
+        "img": "img/Repertory.jpg"
+    },
+    {
+        "activity_name": "ACT Theatre",
+        "description": "A contemporary theater presenting bold and thought-provoking performances by local and national artists.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Theaters and Performing Arts"],
+        "img": "img/act.jpeg"
+    },
+    {
+        "activity_name": "Seattle Symphony",
+        "description": "Renowned for its exceptional musical performances and innovative programming, the Seattle Symphony is a cultural gem of the city.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Theaters and Performing Arts"],
+        "img": "img/symphony.jpg"
+    },
+    {
+        "activity_name": "Pacific Northwest Ballet",
+        "description": "Internationally acclaimed for its artistic innovation and superb performances, Pacific Northwest Ballet is a cornerstone of the Seattle dance scene.",
+        "activity_type": ["Entertainment"],
+        "sub_type": ["Theaters and Performing Arts"],
+        "img": "img/ballet.jpg"
+    }
+   
+    
+]
